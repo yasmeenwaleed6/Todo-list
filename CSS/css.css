@@ -1,0 +1,68 @@
+:root{
+  --gray:#1f1e1e;
+  --blue:rgb(33, 82, 161);
+}
+.bg{
+  background-color:var(--gray)!important ;
+}
+.todolist{
+  margin-top:200px;
+  margin-inline: auto;
+  height: auto;
+  width:50%;
+  
+}
+ul{
+  list-style-type: none;
+  font-size: 14px;
+  
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+ul li {
+  position: relative;
+  padding:2px;
+}
+ul li span{
+  position: absolute;
+  right: 3px;
+  cursor: pointer;
+font-family: "Arial Black", sans-serif;}
+li::before{
+ content: " ";
+  display: inline-block;
+  width: 15px;
+  height:15px;
+  border: 2px solid #333;
+  position: absolute;
+  border-radius: 50%;
+  left:-20px;
+  top:5px;
+  cursor: pointer;
+}
+li.checked::before{
+content: " ";
+  display: inline-block;
+  width: 15px;
+  height:15px;
+  border: 2px solid #333;
+  position: absolute;
+  border-radius: 50%;
+  left:-20px;
+  top:3px;
+  cursor: pointer;
+  background-color: rgb(50, 112, 55);
+}
+.checked{
+  text-decoration: line-through;
+}
+.oswald-uniquifier {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.fade-out{
+  opacity: 0;
+  transform: translateX(50px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}

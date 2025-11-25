@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="../CSS/all.css">
+   <link rel="stylesheet" href="../CSS/bootstrap.css">
+   <link rel="stylesheet" href="../CSS/css.css">
+    <link rel="icon" type="image" href="../images/image.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <title>To Do</title>
+</head>
+<body class="text-capitalize  bg bg-body-secondary ">
+    <div class="container text-capitalize ">
+<div class="todolist p-2  card    rounded-4">
+   <div class="card-header  d-flex  align-items-center">
+<span class="fw-bold fs-5 p-2"> Todo list</span><img src="../images/image.png" class="img-fluid" width="30px">
+   </div>
+   <div class="card-body row justify-content-around  row-col-lg align-content-center g-2">
+<input type="text" placeholder="Enter a Task" id="input_task" class="col-lg-9 col-12 border-1 rounded-2 bg-body-secondary py-2 "><button class="btn btn-outline-success col-lg-2 col-12">  Add</button>
+<div>
+    <ul id="task-list" class="fst-italic fw-bolder">
+        <!-- <li class="checked fade-out">task 1 <span>&times;</span></li>
+         <li>task 2 <span>&times;</span></li>
+         <li>task 3 <span>&times;</span></li>
+        <li>task 4 <span>&times;</span></li> -->
+    </ul>
+    <button class="btn btn-outline-dark" id="clear">clear all</button>
+</div>
+   </div>
+
+</div>
+    </div>
+    <script src="../java/java.js"></script>
+</body>
+</html>
